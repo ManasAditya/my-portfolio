@@ -1,38 +1,47 @@
+import { portfolioData } from "../data/portfolioData";
+
 function Hero() {
   return (
-    <section className="hero">
-
+    <section className="hero" id="home">
       <div className="hero-content">
-
-<div className="avatar">
-  <img src="/manas.png" alt="Manas" />
-</div>
-
-        <p className="intro">Hello, I'm</p>
+        <span className="eyebrow">Hello, I'm</span>
 
         <h1>
-         <span> Manas Aditya Mhatre</span>
+          Manas Aditya <span className="accent-text">Mhatre</span>
         </h1>
 
-        <h3>Big Data & Cloud Computing Student</h3>
+        <p className="hero-role">Big Data &amp; Cloud Computing Student</p>
 
-        <p>
+        <p className="hero-desc">
           Passionate about web development, cloud technologies and building
           practical projects that solve real-world problems.
         </p>
 
-        <div className="hero-buttons">
+        <div className="hero-actions">
           <a href="#projects" className="btn">
             View Projects
           </a>
-
           <a href="#contact" className="btn-secondary">
             Contact Me
           </a>
         </div>
 
+        <div className="hero-links">
+          <a href="https://www.linkedin.com/in/manas-a-02a9653a5" target="_blank" rel="noreferrer">
+            LinkedIn
+          </a>
+          <a href="https://www.instagram.com/manas.aditya24?igsh=YW5jdmE4a3I0ODZr" target="_blank" rel="noreferrer">
+            Instagram
+          </a>
+          <a href={`mailto:${portfolioData.email}`}>Email</a>
+        </div>
       </div>
 
+      <div className="hero-visual">
+        <div className="avatar-frame">
+          <img src="/manas.png" alt="Manas Aditya Mhatre" />
+        </div>
+      </div>
     </section>
   );
 }

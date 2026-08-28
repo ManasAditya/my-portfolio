@@ -3,15 +3,16 @@ import { portfolioData } from "../data/portfolioData";
 function Education() {
   return (
     <section id="education" className="section">
-      <h2>Education</h2>
+      <div className="section-head">
+        <span className="eyebrow">Education</span>
+        <h2>Where I Study</h2>
+      </div>
 
       <div className="education-card">
         <div className="education-dot"></div>
 
         <div className="education-content">
-          <span className="education-year">
-            2026 - Present
-          </span>
+          <span className="education-year">2026 — Present</span>
 
           <h3>{portfolioData.college}</h3>
 

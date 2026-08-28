@@ -1,7 +1,8 @@
 function Footer() {
   return (
     <footer>
-      © 2026 Manas Aditya Mhatre. All Rights Reserved.
+      <span className="footer-role">Big Data &amp; Cloud Computing</span>
+      © 2026 Manas Aditya Mhatre. Built with React.
     </footer>
   );
 }
